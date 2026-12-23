@@ -90,12 +90,12 @@ BEGIN
         BLOCK "040904e4"
         BEGIN
             VALUE "CompanyName", "marwix127" "\0"
-            VALUE "FileDescription", "business_ia" "\0"
+            VALUE "FileDescription", "Stronger" "\0"
             VALUE "FileVersion", VERSION_AS_STRING "\0"
-            VALUE "InternalName", "business_ia" "\0"
+            VALUE "InternalName", "stronger" "\0"
             VALUE "LegalCopyright", "Copyright (C) 2025 marwix127. All rights reserved." "\0"
-            VALUE "OriginalFilename", "business_ia.exe" "\0"
-            VALUE "ProductName", "business_ia" "\0"
+            VALUE "OriginalFilename", "stronger.exe" "\0"
+            VALUE "ProductName", "Stronger" "\0"
             VALUE "ProductVersion", VERSION_AS_STRING "\0"
         END
     END
